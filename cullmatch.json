@@ -1,7 +1,7 @@
 {
-  "ultimaVersione": "0.15.1",
-  "download": "https://github.com/Freename91/cullmatch-release/releases/download/v0.15.1/CullMatch.zip",
-  "note": "Prima versione con aggiornamenti automatici, licenze e codice protetto.",
+  "ultimaVersione": "0.15.2",
+  "download": "https://raw.githubusercontent.com/Freename91/cullmatch-release/main/versioni/v0.15.2/CullMatch.zip",
+  "note": "Raddrizza e ritaglia: ora usa l'algoritmo di Lightroom (come il tasto Auto del ritaglio).",
   "datiUrl": "",
   "datiAttivo": false
 }
