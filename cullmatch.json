@@ -1,7 +1,7 @@
 {
-  "ultimaVersione": "0.16.0",
-  "download": "https://raw.githubusercontent.com/Freename91/cullmatch-release/main/versioni/v0.16.0/CullMatch.zip",
-  "note": "App CullMatch: nuova vista con i volti ingranditi accanto alla foto intera (stato degli occhi, sorriso, clic per ingrandire).",
+  "ultimaVersione": "0.17.0",
+  "download": "https://raw.githubusercontent.com/Freename91/cullmatch-release/main/versioni/v0.17.0/CullMatch.zip",
+  "note": "Raffiche apribili e modificabili nell'app, pagina Sviluppo, l'app impara dalle tue scelte, plugin disponibile anche nel modulo Sviluppo (File > Extra plug-in).",
   "datiUrl": "",
   "datiAttivo": false
 }
