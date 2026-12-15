@@ -1,7 +1,7 @@
 {
-  "ultimaVersione": "0.18.3",
-  "download": "https://raw.githubusercontent.com/Freename91/cullmatch-release/main/versioni/v0.18.3/CullMatch.zip",
-  "note": "CullMatch Video: il tremolio ora misura solo il movimento della camera (non delle persone); movimenti fluidi che seguono il soggetto, panoramiche e tilt non sono piu' scarti; controlla anche l'orizzonte che balla.",
+  "ultimaVersione": "0.18.4",
+  "download": "https://raw.githubusercontent.com/Freename91/cullmatch-release/main/versioni/v0.18.4/CullMatch.zip",
+  "note": "Lightroom: le foto Viola sono il modello per macchina (ognuna usa la Viola della stessa macchina piu' vicina nel tempo) e non vengono mai rietichettate.",
   "datiUrl": "",
   "datiAttivo": false
 }
