@@ -1,7 +1,7 @@
 {
-  "ultimaVersione": "0.18.4",
-  "download": "https://raw.githubusercontent.com/Freename91/cullmatch-release/main/versioni/v0.18.4/CullMatch.zip",
-  "note": "Lightroom: le foto Viola sono il modello per macchina (ognuna usa la Viola della stessa macchina piu' vicina nel tempo) e non vengono mai rietichettate.",
+  "ultimaVersione": "0.19.0",
+  "download": "https://raw.githubusercontent.com/Freename91/cullmatch-release/main/versioni/v0.19.0/CullMatch.zip",
+  "note": "Lightroom: nuovo comando 'Allinea le macchine' (bilanciamento del bianco, esposizione, bianchi e neri tra macchine diverse, momento per momento).",
   "datiUrl": "",
   "datiAttivo": false
 }
