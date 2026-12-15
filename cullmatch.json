@@ -1,7 +1,7 @@
 {
-  "ultimaVersione": "0.17.0",
-  "download": "https://raw.githubusercontent.com/Freename91/cullmatch-release/main/versioni/v0.17.0/CullMatch.zip",
-  "note": "Raffiche apribili e modificabili nell'app, pagina Sviluppo, l'app impara dalle tue scelte, plugin disponibile anche nel modulo Sviluppo (File > Extra plug-in).",
+  "ultimaVersione": "0.18.0",
+  "download": "https://raw.githubusercontent.com/Freename91/cullmatch-release/main/versioni/v0.18.0/CullMatch.zip",
+  "note": "DaVinci Resolve: CullMatch Video in Workspace > Script da ogni pagina, colore per fotocamera (LUT automatica) con pareggio tra camere, apprendimento in background mentre monti.",
   "datiUrl": "",
   "datiAttivo": false
 }
