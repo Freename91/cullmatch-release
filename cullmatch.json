@@ -1,7 +1,7 @@
 {
-  "ultimaVersione": "0.15.2",
-  "download": "https://raw.githubusercontent.com/Freename91/cullmatch-release/main/versioni/v0.15.2/CullMatch.zip",
-  "note": "Raddrizza e ritaglia: ora usa l'algoritmo di Lightroom (come il tasto Auto del ritaglio).",
+  "ultimaVersione": "0.16.0",
+  "download": "https://raw.githubusercontent.com/Freename91/cullmatch-release/main/versioni/v0.16.0/CullMatch.zip",
+  "note": "App CullMatch: nuova vista con i volti ingranditi accanto alla foto intera (stato degli occhi, sorriso, clic per ingrandire).",
   "datiUrl": "",
   "datiAttivo": false
 }
