@@ -1,7 +1,7 @@
 {
-  "ultimaVersione": "0.18.1",
-  "download": "https://raw.githubusercontent.com/Freename91/cullmatch-release/main/versioni/v0.18.1/CullMatch.zip",
-  "note": "CullMatch Video: barra di avanzamento con tempo che manca (Resolve resta usabile durante l'analisi), scarti sulla traccia 2, pulsante Spegni | Accendi tutte le clip scartate.",
+  "ultimaVersione": "0.18.2",
+  "download": "https://raw.githubusercontent.com/Freename91/cullmatch-release/main/versioni/v0.18.2/CullMatch.zip",
+  "note": "CullMatch Video: l'apprendimento ora conta anche gli scarti (ignora le timeline grezze appena importate); osservatore piu' robusto.",
   "datiUrl": "",
   "datiAttivo": false
 }
