@@ -1,8 +1,7 @@
 {
   "ultimaVersione": "0.19.2",
   "download": "https://raw.githubusercontent.com/Freename91/cullmatch-release/main/versioni/v0.19.2/CullMatch.zip",
-  "note": "Allinea le macchine: confronto a coppie (stessa scena), bianco misurato sui bianchi veri, Color Grading per profili colore diversi, le Viola non vengono toccate.",
+  "note": "Allinea le macchine: dopo la correzione rifà il controllo sulle foto ricalcolate (2 passaggi) e corregge il residuo.",
   "datiUrl": "",
-  "datiAttivo": false,
-  "version": "0.19.2"
+  "datiAttivo": false
 }
